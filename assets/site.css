@@ -117,3 +117,6 @@ time{color:var(--silver-soft);font-size:.87rem;font-variant-numeric:tabular-nums
 /* ResumeCraft AI accents */
 :root{--blue:#7C5CE0;--blue-bright:#9B7BE0}
 .site-nav .cta{background:var(--blue)}
+.store-badges{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:10px 0}
+.store-badges a{display:block;line-height:0}
+.store-badges img.store-badge{height:40px;width:auto;max-width:none;border-radius:0}
